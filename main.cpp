@@ -37,8 +37,8 @@ int main(int argv,char** argc) {
     .value_or(DEFAULT_THREADS); // set default threads if not available
     int depth = result->get<int>("depth")
     .value_or(DEFAULT_DEPTH);
-    Scraper::Scraper s;
-    auto res = s
+    
+    auto res = Croul::Scraper::Scraper::make()
         .addHandle(c)
         .addUrl(begin_url)
         .addDepth(depth)

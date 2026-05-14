@@ -44,5 +44,7 @@ namespace Croul::Scraper {
             Scraper addMaxThreads(int max_threads);
 
             std::expected<std::monostate, fetch_error_t> run();
+
+            static Scraper make();
     };
 }

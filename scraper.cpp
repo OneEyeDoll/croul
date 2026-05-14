@@ -132,3 +132,7 @@ std::expected<std::monostate, fetch_error_t> Croul::Scraper::Scraper::run() {
     }
     return {};
 }
+
+Scraper Croul::Scraper::Scraper::make() {
+    return Scraper();
+}
